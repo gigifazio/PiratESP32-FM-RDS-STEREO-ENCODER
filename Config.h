@@ -48,7 +48,7 @@
 
 // Manual override hook (can be defined in .ino or build flags)
 // #define PROJ_TARGET_ESP32
-// #define PROJ_TARGET_ESP32S3
+#define PROJ_TARGET_ESP32S3
 
 #if !defined(PROJ_TARGET_ESP32) && !defined(PROJ_TARGET_ESP32S3)
 #if defined(CONFIG_IDF_TARGET_ESP32)
@@ -174,12 +174,12 @@ constexpr int PIN_ADC_LRCK = 33; // ADC word select (LRCK / WS) — shared with 
 constexpr int PIN_ADC_DIN = 34;  // ADC serial data input (input-only pin)
 
 // ---- SPI Pin Assignments for ILI9341 ----
-constexpr int TFT_SCK = 18;  // VSPI SCK
-constexpr int TFT_MOSI = 23; // VSPI MOSI
-constexpr int TFT_DC = 2;    // Data/Command select (adjust as needed)
-constexpr int TFT_CS = 5;    // Chip select (GPIO5 typical)
-constexpr int TFT_RST = 16;  // Hardware reset (adjust as needed)
-constexpr int TFT_BL = -1;   // TFT Backlight Control Pin (-1 if backlight is hard-wired to power)
+constexpr int TFT_SCK  = 3;  // VSPI SCK
+constexpr int TFT_MOSI = 45; // VSPI MOSI
+constexpr int TFT_DC   = 47;    // Data/Command select (adjust as needed)
+constexpr int TFT_CS   = 14;    // Chip select (GPIO5 typical)
+constexpr int TFT_RST  = 21;  // Hardware reset (adjust as needed)
+constexpr int TFT_BL   = -1;   // TFT Backlight Control Pin (-1 if backlight is hard-wired to power)
 
 #elif defined(PROJ_TARGET_ESP32S3)
 
@@ -200,12 +200,12 @@ constexpr int PIN_ADC_LRCK = 6; // ADC word select (LRCK / WS)
 constexpr int PIN_ADC_DIN = 5;  // ADC serial data input
 
 // ---- SPI Pin Assignments for ILI9341 ----
-constexpr int TFT_SCK = 40;  // SPI clock (SCLK)
-constexpr int TFT_MOSI = 41; // SPI data out (MOSI / SDI)
-constexpr int TFT_DC = 42;   // Data/Command select (DC / RS)
-constexpr int TFT_CS = 1;    // Chip select (CS)
-constexpr int TFT_RST = 2;   // Hardware reset (RST)
-constexpr int TFT_BL = -1;   // TFT Backlight Control Pin (-1 if backlight is hard-wired to power)
+constexpr int TFT_SCK  = 3;  //40;  // SPI clock (SCLK)
+constexpr int TFT_MOSI = 45; //41; // SPI data out (MOSI / SDI)
+constexpr int TFT_DC   = 47; //42;   // Data/Command select (DC / RS)
+constexpr int TFT_CS   = 14; //1;    // Chip select (CS)
+constexpr int TFT_RST  = 21;  //2;   // Hardware reset (RST)
+constexpr int TFT_BL   = -1;   // TFT Backlight Control Pin (-1 if backlight is hard-wired to power)
 
 #endif
 

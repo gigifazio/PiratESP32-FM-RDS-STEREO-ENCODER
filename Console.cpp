@@ -1841,10 +1841,10 @@ static void apply_factory_defaults()
     DSP_pipeline::setPilotHold(Config::SILENCE_HOLD_MS);
 
     // RDS content defaults
-    RDSAssembler::setPS("PiratESP");
-    RDSAssembler::setRT("Hello from ESP32 FM Stereo RDS encoder!");
+    RDSAssembler::setPS("Gigi Tx");
+    RDSAssembler::setRT("Hello from Gigi FM Stereo RDS encoder!");
     RDSAssembler::rtListClear();
-    RDSAssembler::setRtPeriod(30);
+    RDSAssembler::setRtPeriod(40);
 
     // Console defaults
     // Set default log level to INFO (balance between information and verbosity)

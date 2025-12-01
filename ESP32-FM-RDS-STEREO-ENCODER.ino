@@ -130,7 +130,7 @@ void setup()
             };
 
             // Title
-            const char *title = "PiratESP32";
+            const char *title = "GigiFm32";
             int title_size = 3;
             int title_y = 10;
             gfx->setTextSize(title_size);
