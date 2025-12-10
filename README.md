@@ -57,12 +57,12 @@ The project works with the following components, or even better with the board d
 ```
 Master Clock (shared):  GPIO 8  (22.579 MHz or 24.576 MHz MCLK)
 
-DAC Output:
+DAC Output (PCM5102):                ->>>>>> Intertito Con ADC???
   BCK  (Bit Clock):     GPIO 9
   LRCK (Word Select):   GPIO 11
   DOUT (Serial Data):   GPIO 10
 
-ADC Input:
+ADC Input (PCM1808):                 ->>>>>> Intertito Con DAC???
   BCK  (Bit Clock):     GPIO 4
   LRCK (Word Select):   GPIO 6
   DIN  (Serial Data):   GPIO 5

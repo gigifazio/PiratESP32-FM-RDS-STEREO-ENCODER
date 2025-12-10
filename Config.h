@@ -189,15 +189,15 @@ constexpr int TFT_BL   = -1;   // TFT Backlight Control Pin (-1 if backlight is 
 // ---- Master Clock (Shared) ----
 constexpr int PIN_MCLK = 8; // 24.576 MHz MCLK output (shared by ADC and DAC)
 
-// ---- DAC Interface (I2S TX @ SAMPLE_RATE_DAC) ----
-constexpr int PIN_DAC_BCK = 9;   // DAC bit clock (BCK)
-constexpr int PIN_DAC_LRCK = 11; // DAC word select (LRCK / WS)
+// ---- DAC Interface (I2S TX @ SAMPLE_RATE_DAC) PCM5102----
+constexpr int PIN_DAC_BCK  = 9;   // DAC bit clock (BCK)
+constexpr int PIN_DAC_LRCK = 11;  // DAC word select (LRCK / WS)
 constexpr int PIN_DAC_DOUT = 10; // DAC serial data output
 
 // ---- ADC Interface (I2S RX @ SAMPLE_RATE_ADC) ----
-constexpr int PIN_ADC_BCK = 4;  // ADC bit clock (BCK)
-constexpr int PIN_ADC_LRCK = 6; // ADC word select (LRCK / WS)
-constexpr int PIN_ADC_DIN = 5;  // ADC serial data input
+constexpr int PIN_ADC_BCK  = 4;  // ADC bit clock (BCK)
+constexpr int PIN_ADC_LRCK = 6;  // ADC word select (LRCK / WS)
+constexpr int PIN_ADC_DIN  = 5;  // ADC serial data input
 
 // ---- SPI Pin Assignments for ILI9341 ----
 constexpr int TFT_SCK  = 3;  //40;  // SPI clock (SCLK)
